@@ -5,7 +5,7 @@ BlackBox records your **World of Warcraft: Forever** sessions and lets you watch
 - **An addon** notes where you go and what happens to you. It only reads: it never acts in the game.
 - **A viewer** for Windows shows your sessions again, and those your friends send you.
 
-This is a test version (beta), made by a player in their free time. It is free.
+This is a test version (alpha), made by a player in their free time. It is free.
 
 ## Download
 
